@@ -1,0 +1,25 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="device_forever" id="T$f)1PM/fb+AcaROL_S2" x="205" y="-143"><statement name="HANDLER"><block type="device_show_leds" id="x$]]k}D|h)J}}RKy5/Sh"><field name="LEDS">`
+        # . . . . 
+        # . . . . 
+        # # # . . 
+        # . # . . 
+        # # # . .
+        `</field><next><block type="device_show_leds" id="(/RLyp,~NzdA1EsfO+zq"><field name="LEDS">`
+        . . # # # 
+        . . . . # 
+        . . . . # 
+        . . . . # 
+        . . . . #
+        `</field><next><block type="basic_show_icon" id="0)Ei?Oe/%{?u3a%6Lci|"><field name="i">IconNames.Angry</field><next><block type="device_show_leds" id="z_q_a5mN1`r39tf[0gHh"><field name="LEDS">`
+        # . . . . 
+        # . . . . 
+        # # # . . 
+        # . # . . 
+        # # # . .
+        `</field><next><block type="device_show_leds" id="v5e:Ue+:dbwf|CU_ZlAv"><field name="LEDS">`
+        . . # # # 
+        . . # . # 
+        . . # # # 
+        . . . . # 
+        . . . . #
+        `</field><next><block type="device_print_message" id="I$6~!i_K#T@Fo=So]:VS"><value name="text"><shadow type="text" id="MV3-Mtxm_AToQrxxl;7P"><field name="TEXT">dakshesh is a chopped nigger</field></shadow></value><next><block type="music_playable_play" id="6bvxkIMyI$`K6U6j23Im"><field name="playbackMode">music.PlaybackMode.LoopingInBackground</field><value name="toPlay"><shadow type="music_string_playable" id="#6Ut7DY+sFxj7@jWo_mi"><value name="melody"><shadow type="melody_editor" id="f!oN~NpJB$*ZZxKPc{wu"><field name="melody">"- - - - - - - - "</field></shadow></value><value name="bpm"><shadow type="math_number_minmax" id="m{uHS^F5SY;ub+r7ZkED"><mutation min="40" max="500" label="Bpm" precision="0"></mutation><field name="SLIDER">120</field></shadow></value></shadow><block type="music_string_playable" id="sC2a]`:{W`|qi}Ya!.;R"><value name="melody"><shadow type="melody_editor" id="E8gK`~n:.POlmjwz@,eX"><field name="melody">"A D - - B G E C5 "</field></shadow></value><value name="bpm"><shadow type="math_number_minmax" id="qkljBnrMnXy{EP~O:CcK"><mutation min="40" max="500" label="Bpm" precision="0"></mutation><field name="SLIDER">120</field></shadow></value></block></value></block></next></block></next></block></next></block></next></block></next></block></next></block></statement></block><block type="pxt-on-start" id="InZ[7c-;.c(VO`tukOnC" x="0" y="0"></block></xml>
